@@ -236,14 +236,5 @@ Glenda Mic Lock should now launch automatically when you log in to Windows.
 
 ---
 
-## Technologies
-
-- Python
-- uv
-- PyInstaller
-- comtypes
-
----
-
 **Glenda Mic Lock**  
 *Developed for Windows.*
