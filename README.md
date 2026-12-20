@@ -63,6 +63,7 @@ Open `config.toml` with any text editor, such as Notepad, to customize the appli
 You can configure the desired microphone volume level and other available application settings directly in this file.
 
 **Important:**
+
 - Close the application before editing the configuration file.
 - Save the file after making changes.
 - Restart the application to apply the updated settings.
@@ -180,6 +181,67 @@ dist/Glenda Mic Lock/Glenda Mic Lock.exe
 ```
 
 **Important:** When distributing the application, provide the entire `Glenda Mic Lock` folder, including the `_internal` directory. Do not distribute the EXE file alone when using `--onedir`.
+
+---
+
+## Run at Windows Startup
+
+To make Glenda Mic Lock start automatically whenever Windows starts, add the application to the Windows Startup folder.
+
+### 1. Locate the Application
+
+Navigate to the build output directory:
+
+```text
+dist/Glenda Mic Lock/
+```
+
+Locate:
+
+```text
+Glenda Mic Lock.exe
+```
+
+### 2. Open the Windows Startup Folder
+
+Press `Win + R` on your keyboard.
+
+Enter the following command:
+
+```text
+shell:startup
+```
+
+Press Enter to open the Windows Startup folder.
+
+### 3. Create a Shortcut
+
+1. Right-click `Glenda Mic Lock.exe`.
+2. Select **Create shortcut**.
+3. Copy the newly created shortcut.
+4. Paste it into the Windows Startup folder opened earlier.
+
+### 4. Verify Startup
+
+Restart Windows or sign out and sign in again.
+
+Glenda Mic Lock should now launch automatically when you log in to Windows.
+
+**Important:**
+
+- Keep the entire `Glenda Mic Lock` build folder in its original location.
+- Do not move or delete the application files after creating the shortcut.
+- Only place the shortcut in the Startup folder, not the EXE and its dependencies separately.
+- If you want to disable automatic startup, simply remove the shortcut from the Startup folder.
+
+---
+
+## Technologies
+
+- Python
+- uv
+- PyInstaller
+- comtypes
 
 ---
 
