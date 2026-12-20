@@ -1,0 +1,5 @@
+[mic]
+volume = 100
+
+[app]
+interval = 0.5

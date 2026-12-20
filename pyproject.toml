@@ -1,0 +1,17 @@
+[project]
+name = "glenda-mic-lock"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pycaw>=20260927",
+    "pyinstaller>=6.22.3",
+]
+
+[project.scripts]
+glenda-mic-lock = "glenda_mic_lock:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
