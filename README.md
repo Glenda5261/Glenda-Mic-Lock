@@ -136,6 +136,7 @@ uv run pyinstaller `
   --noconfirm `
   --noconsole `
   --icon "assets\icon.ico" `
+  --version-file "version_info.txt" `
   --paths src `
   --collect-submodules glenda_mic_lock `
   --collect-submodules comtypes `

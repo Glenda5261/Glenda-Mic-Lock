@@ -36,7 +36,9 @@ def watch_mic_volume(interval: float = 0.25, threshold_pct: float = 0.5):
                 print(f"Change detect -> Volume: {cur_level:.1f}% | Mute: {cur_mute}")
                 last_level = cur_level
                 last_mute = cur_mute
-                set_mic_volume_percent(100)
+                # ปรับ set_mic_volume_percent(100) เป็น set_mic_volume_percent(get_volume_config())
+                # ก่อนปรับแก้ ของเดิมปรับที่ 100 ตลอดไม่ได้อ่านจาก config
+                set_mic_volume_percent(get_volume_config())
 
                 
     except KeyboardInterrupt:
@@ -52,7 +54,8 @@ if __name__ == "__main__":
     # print(get_mic_volume_percent())
     start_step()
     try : 
-        if get_mic_volume_percent() < get_volume_config() :
+        if get_mic_volume_percent() < get_volume_config() or get_mic_volume_percent() > get_volume_config():
+            print(get_volume_config())
             set_mic_volume_percent(get_volume_config())
     except Exception as e :
         print("Can't check volume : ",e)

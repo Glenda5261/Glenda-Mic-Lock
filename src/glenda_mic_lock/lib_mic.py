@@ -65,7 +65,7 @@ def get_mic_volume_interface(device):
     interface = device.Activate(IAudioEndpointVolume._iid_, CLSCTX_ALL, None)
     return cast(interface, POINTER(IAudioEndpointVolume))
 
-def set_mic_volume_percent(percent: float, role=ERole.eConsole):
+def set_mic_volume_percent(percent: int, role=ERole.eConsole):
     """ตั้งระดับเสียงไมค์เป็น 0 - 100 (%)"""
     level = max(0.0, min(1.0, percent / 100.0))
     device = get_default_mic_device(role)
